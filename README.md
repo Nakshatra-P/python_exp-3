@@ -1,7 +1,8 @@
 
-#**Experiment 3: Study of Tuple in Python** **Name:** Nakshatra Parshwanath **PRN:** 25070123132
+**Experiment 3: Study of Tuple in Python** 
+**Name:** Nakshatra Parshwanath **PRN:** 25070123132
 
-##*AIM*: **To study the tuple data type in Python and understand its properties, creation, and basic operations.**
+**AIM**: **To study the tuple data type in Python and understand its properties, creation, and basic operations.**
 
 **THEORY**:
 A tuple is a built-in data type in Python used to store multiple values in a single variable. Tuples are written using parentheses () and elements are separated by commas.
@@ -104,4 +105,5 @@ Because tuples are immutable, they are memory-efficient and faster compared to l
           Display results
 
 **CONCLUSION:**
+
 We learned how to create tuples, access their elements using indexing, and perform operations such as concatenation, repetition, counting, and tuple unpacking. The immutability property of tuples was clearly understood by comparing tuples with lists and observing memory locations using the id() function. Built-in functions like max(), min(), len(), sum(), and count() were also used effectively. Thus, this experiment helped in understanding how tuples are efficiently used to store fixed and unchangeable data in Python programs.
